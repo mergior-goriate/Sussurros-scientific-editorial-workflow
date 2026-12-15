@@ -30,7 +30,7 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 └── README.md
 ```
 
-- **` .claude/skills/sussurros-scientific-editorial-workflow/SKILL.md`** — instalação ao nível do projecto para Claude Code.
+- **`.claude/skills/sussurros-scientific-editorial-workflow/SKILL.md`** — instalação ao nível do projecto para Claude Code.
 - **`SKILL.md`** — cópia autónoma da Skill para consulta e integração noutros ambientes compatíveis.
 - **`docs/fluxo-editorial.md`** — visão operacional do processo editorial e critérios de qualidade.
 
