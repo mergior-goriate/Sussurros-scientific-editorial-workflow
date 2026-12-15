@@ -30,14 +30,14 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 └── README.md
 ```
 
-- **`.claude/skills/scientific-editorial/SKILL.md`** — instalação ao nível do projecto para Claude Code.
+- **` .claude/skills/sussurros-scientific-editorial-workflow/SKILL.md`** — instalação ao nível do projecto para Claude Code.
 - **`SKILL.md`** — cópia autónoma da Skill para consulta e integração noutros ambientes compatíveis.
 - **`docs/fluxo-editorial.md`** — visão operacional do processo editorial e critérios de qualidade.
 
 ## Instalação no Claude Code
 
 1. Clone ou descarregue este repositório.
-2. Copie `.claude/skills/scientific-editorial/` para a pasta `.claude/skills/` do projecto onde pretende utilizar a Skill.
+2. Copie ` .claude/skills/sussurros-scientific-editorial-workflow/` para a pasta `.claude/skills/` do projecto onde pretende utilizar a Skill.
 3. Abra esse projecto no Claude Code.
 4. Peça uma tarefa editorial, por exemplo:
 
