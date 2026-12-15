@@ -1,0 +1,10 @@
+Crie uma única imagem principal horizontal em 16:9, de margem a margem, para um artigo do Sussurros do Saber.
+
+Tema do artigo, para orientar a imagem: {titulo}
+Ideia que a imagem deve tornar visível: {conceito}
+Cena e elemento principal: {cena}
+Limite de interpretação científica: {limite}
+
+Use colagem editorial com papel marfim, recortes fotográficos ou ilustrados e textura fina de impressão. Use azul-cobalto e vermelho vermelhão como acentos, com mostarda pontual, se a cena beneficiar dessas cores. Componha um ponto focal claro perto do centro, com margem para o recorte e leitura em miniatura. Mantenha o fundo simples e ligado ao conceito.
+
+Entregue uma ilustração conceptual. Não desenhe o título, texto, números, logótipos ou marcas de água. Não invente dados nem imite uma fotografia documental ou um registo experimental.

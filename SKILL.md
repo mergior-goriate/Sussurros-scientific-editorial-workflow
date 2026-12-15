@@ -291,7 +291,7 @@ Tabelas e gráficos devem ter títulos, unidades, notas e fontes quando aplicáv
 
 #### Imagem principal do artigo
 
-Ao criar uma capa ou preparar um prompt, consultar o [guia de capas editoriais](.claude/skills/sussurros-scientific-editorial-workflow/references/capas-editoriais.md). Partir da ideia central do artigo, escolher uma cena legível em miniatura e indicar o limite da metáfora visual. Usar a ferramenta de imagem disponível e entregar texto alternativo e crédito com o ficheiro.
+Ao criar uma capa ou preparar um prompt, consultar o [guia de capas editoriais](references/capas-editoriais.md). Partir da ideia central do artigo, escolher uma cena legível em miniatura e indicar o limite da metáfora visual. Usar a ferramenta de imagem disponível e entregar texto alternativo e crédito com o ficheiro.
 
 ### Fase 13 — SEO, metadados e apresentação digital
 
@@ -858,3 +858,14 @@ Entregar o conteúdo integral num ficheiro `.md`, pronto para edição e publica
 - O título tem menos de 70 caracteres?
 - A meta description tem entre 25 e 160 caracteres?
 - O ficheiro Markdown está completo e sem placeholders?
+
+
+## Integração com plataformas e agentes
+
+Esta Skill segue o formato aberto Agent Skills: um directório com `SKILL.md` e recursos opcionais (`references/`, `scripts/` e `assets/`). O fluxo editorial é independente do fornecedor. Os directórios específicos de cada agente são apenas pontos de descoberta e instalação; o conteúdo deve manter-se sincronizado.
+
+- **Codex:** usar `.agents/skills/sussurros-scientific-editorial-workflow/` no repositório.
+- **Claude Code:** usar `.claude/skills/sussurros-scientific-editorial-workflow/`.
+- **ChatGPT:** o formato Agent Skills pode ser integrado em experiências OpenAI que suportem Skills, incluindo plugins com Skills e integrações através da API. O repositório GitHub, por si só, não instala automaticamente esta Skill na interface normal do ChatGPT. Para a disponibilizar no ChatGPT como experiência integrada, é necessário empacotá-la num plugin compatível ou ligá-la a uma aplicação/API que suporte Skills.
+
+A disponibilidade concreta depende do produto, plano, ambiente e mecanismo de integração. Não presumir que uma pasta local é automaticamente carregada em todas as interfaces.
