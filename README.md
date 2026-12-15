@@ -128,3 +128,9 @@ A Skill inclui módulos opcionais para:
 Os módulos são activados conforme a tarefa. A Skill não declara verificações, registos, aprovações ou procedimentos que não tenham sido efectivamente realizados.
 
 Consulte [Funcionalidades avançadas](docs/funcionalidades-avancadas.md) para os protocolos operacionais.
+
+
+## Modo de artigo científico em Markdown
+
+A Skill inclui um modo específico para produzir artigos científicos aprofundados em ficheiro `.md`, com citações no texto, referências verificadas, metadados SEO, gráficos adequados aos dados e imagens de licença livre com atribuição confirmada. Consulte o [prompt operacional](docs/prompt-artigo-cientifico-markdown.md).
+
