@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sussurros Scientific Editorial Workflow"
+  short_description: "Research, write and review scientific content with editorial rigour."
+  default_prompt: "Use the Sussurros scientific editorial workflow to research and prepare this content with verified sources, citations and editorial checks."
