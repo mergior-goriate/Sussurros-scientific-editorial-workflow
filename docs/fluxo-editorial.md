@@ -37,6 +37,7 @@ Este documento apresenta a sequência operacional da Skill. As instruções comp
 - Não converter correlação em causalidade.
 - Não ocultar resultados contraditórios nem limitações relevantes.
 - Não usar uma imagem sem verificar a origem e as condições de utilização.
+- Para a imagem principal, consultar o [guia de capas editoriais](../.claude/skills/sussurros-scientific-editorial-workflow/references/capas-editoriais.md).
 - Distinguir factos, resultados, hipóteses, interpretações e questões em aberto.
 - Assinalar informação não confirmada em vez de a completar por adivinhação.
 

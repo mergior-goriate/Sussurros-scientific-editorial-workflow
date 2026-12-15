@@ -21,7 +21,12 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 ├── .claude/
 │   └── skills/
 │       └── sussurros-scientific-editorial-workflow/
-│           └── SKILL.md
+│           ├── SKILL.md
+│           ├── references/
+│           │   ├── capas-editoriais.md
+│           │   └── prompt-capa-editorial.txt
+│           └── scripts/
+│               └── gerar_prompt_capa.py
 ├── docs/
 │   └── fluxo-editorial.md
 ├── SKILL.md
@@ -59,6 +64,22 @@ Ao iniciar uma tarefa, forneça o tema ou manuscrito e, quando relevante, indiqu
 - dados, documentos ou referências que devem ser considerados.
 
 Se faltar um elemento que altere materialmente o trabalho, a Skill deve pedir esclarecimento. Quando for possível avançar, deve declarar pressupostos e limitações.
+
+## Capas dos artigos
+
+O [guia de capas](.claude/skills/sussurros-scientific-editorial-workflow/references/capas-editoriais.md) reúne a direcção visual, exemplos e critérios de revisão das ilustrações principais do portal.
+
+A partir da raiz do repositório, gere um prompt em texto com Python 3.
+
+```sh
+python3 .claude/skills/sussurros-scientific-editorial-workflow/scripts/gerar_prompt_capa.py \
+  --titulo "O problema da causalidade na aprendizagem automática" \
+  --conceito "Intervir muda as condições em que o resultado é observado." \
+  --cena "Uma mão roda uma válvula de irrigação sobre campos cultivados." \
+  --limite "A cena é conceptual e não mostra um efeito medido na colheita."
+```
+
+Use o prompt na ferramenta de geração de imagens disponível. O guia indica como rever a capa e preparar o texto alternativo e o crédito.
 
 ## Modos de execução
 
