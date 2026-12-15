@@ -45,3 +45,8 @@ Este documento apresenta a sequência operacional da Skill. As instruções comp
 Antes da entrega, confirmar que o texto responde à pergunta, corresponde ao género declarado, utiliza fontes verificáveis, sustenta as afirmações centrais, reconhece limitações, apresenta citações e referências consistentes e cumpre os requisitos visuais e técnicos aplicáveis.
 
 A expressão «pronto para publicação» só deve ser utilizada depois de verificados os requisitos da publicação de destino. A responsabilidade científica e a decisão editorial permanecem com os autores e a equipa editorial.
+
+
+## Módulos complementares
+
+A sequência principal pode ser complementada por auditoria bibliográfica, avaliação da evidência, revisão sistemática ou de escopo, verificação ética, transparência sobre IA, reprodutibilidade, avaliação de revistas, revisão por pares e acompanhamento pós-publicação. A aplicação deve ser proporcional ao género e ao risco da tarefa. Consulte [funcionalidades avançadas](funcionalidades-avancadas.md) para os procedimentos.

@@ -88,3 +88,22 @@ Por defeito, o material segue português de Moçambique e a ortografia anterior 
 ## Contribuições e licença
 
 Consulte [CONTRIBUTING.md](CONTRIBUTING.md) antes de propor alterações. O repositório é distribuído sob a licença MIT; veja [LICENSE](LICENSE).
+
+
+## Funcionalidades avançadas
+
+A Skill inclui módulos opcionais para:
+- encaminhamento da tarefa e planeamento proporcional;
+- auditoria de referências, DOI e correspondência entre citações e afirmações;
+- avaliação da força, consistência e aplicabilidade da evidência;
+- preparação de revisões sistemáticas e de escopo;
+- ética, autoria, conflitos de interesse e transparência na utilização de IA;
+- reprodutibilidade de dados e análises computacionais;
+- avaliação de revistas científicas e verificação de indexação;
+- revisão por pares e resposta aos revisores;
+- gestão de versões, correcções e actualizações pós-publicação;
+- controlo de consistência entre texto, tabelas e figuras.
+
+Os módulos são activados conforme a tarefa. A Skill não declara verificações, registos, aprovações ou procedimentos que não tenham sido efectivamente realizados.
+
+Consulte [Funcionalidades avançadas](docs/funcionalidades-avancadas.md) para os protocolos operacionais.
