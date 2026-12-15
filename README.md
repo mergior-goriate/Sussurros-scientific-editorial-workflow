@@ -134,3 +134,9 @@ Consulte [Funcionalidades avançadas](docs/funcionalidades-avancadas.md) para os
 
 A Skill inclui um modo específico para produzir artigos científicos aprofundados em ficheiro `.md`, com citações no texto, referências verificadas, metadados SEO, gráficos adequados aos dados e imagens de licença livre com atribuição confirmada. Consulte o [prompt operacional](docs/prompt-artigo-cientifico-markdown.md).
 
+
+
+## Modo de notícia e reportagem científica
+
+A Skill também permite produzir notícias científicas recentes, notícias de investigação e reportagens sobre ciência, tecnologia, ambiente, saúde e histórias humanas ligadas à investigação. O modo inclui verificação de actualidade, confirmação de fontes primárias e independentes, atribuição jornalística, imagens com licença confirmada, metadados SEO e entrega em Markdown. Consulte o [prompt operacional](docs/prompt-noticia-reportagem-cientifica.md).
+
