@@ -1,8 +1,8 @@
 # Sussurros do Saber — Scientific Editorial Workflow
 
-Fluxo integrado de investigação, pesquisa bibliográfica, redacção e revisão científica para a produção de conteúdos do **Sussurros do Saber**.
+Fluxo integrado e multiplataforma de investigação, pesquisa bibliográfica, redacção e revisão científica para o **Sussurros do Saber**.
 
-Este repositório reúne uma Skill reutilizável e documentação editorial. O fluxo acompanha o trabalho desde a definição do tema até à verificação final e preparação para publicação. Abrange divulgação científica, análise, revisão de literatura, investigação original, revisão de manuscritos e preparação para publicação.
+O núcleo editorial é independente de plataforma e segue o formato aberto de Agent Skills. Pode ser utilizado no Claude Code, Codex e ChatGPT, respeitando as diferenças de instalação e carregamento de cada produto.
 
 ## Objectivos
 
@@ -10,7 +10,7 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 - Localizar, avaliar e verificar fontes científicas e documentais.
 - Confirmar a correspondência entre afirmações e referências.
 - Organizar evidências, resultados divergentes e limitações.
-- Redigir e rever textos com rigor científico e linguagem clara.
+- Produzir artigos científicos, notícias e reportagens com rigor.
 - Verificar citações, DOI, imagens, licenças, metadados e ligações.
 - Preparar conteúdos para publicação no portal Sussurros do Saber.
 
@@ -18,68 +18,69 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 
 ```text
 .
+├── .agents/
+│   └── skills/
+│       └── sussurros-scientific-editorial-workflow/
+│           ├── SKILL.md
+│           ├── agents/openai.yaml
+│           ├── references/
+│           └── scripts/
 ├── .claude/
 │   └── skills/
 │       └── sussurros-scientific-editorial-workflow/
 │           ├── SKILL.md
 │           ├── references/
-│           │   ├── capas-editoriais.md
-│           │   └── prompt-capa-editorial.txt
 │           └── scripts/
-│               └── gerar_prompt_capa.py
 ├── docs/
-│   └── fluxo-editorial.md
+│   ├── fluxo-editorial.md
+│   ├── funcionalidades-avancadas.md
+│   ├── prompt-artigo-cientifico-markdown.md
+│   └── prompt-noticia-reportagem-cientifica.md
 ├── SKILL.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
 ```
 
-- **`.claude/skills/sussurros-scientific-editorial-workflow/SKILL.md`** — instalação ao nível do projecto para Claude Code.
-- **`SKILL.md`** — cópia autónoma da Skill para consulta e integração noutros ambientes compatíveis.
-- **`docs/fluxo-editorial.md`** — visão operacional do processo editorial e critérios de qualidade.
+- **`SKILL.md`** — versão principal e independente de plataforma.
+- **`.agents/skills/...`** — pacote compatível com a descoberta de Skills pelo Codex e com o formato de Skills do ChatGPT.
+- **`.claude/skills/...`** — localização de instalação para Claude Code.
+- **`docs/`** — documentação, protocolos e prompts operacionais.
 
-## Instalação no Claude Code
+## Compatibilidade e instalação
 
-1. Clone ou descarregue este repositório.
-2. Copie `.claude/skills/sussurros-scientific-editorial-workflow/` para a pasta `.claude/skills/` do projecto onde pretende utilizar a Skill.
-3. Abra esse projecto no Claude Code.
-4. Peça uma tarefa editorial, por exemplo:
+### Codex
 
-   > Usa a Skill sussurros-scientific-editorial-workflow para planear um artigo de divulgação científica sobre resistência bacteriana. Apresenta primeiro a pergunta editorial e a estratégia de pesquisa.
+Para utilização ao nível do repositório, clone o projecto e mantenha a pasta `.agents/skills/sussurros-scientific-editorial-workflow/` na raiz do repositório. O Codex procura Skills de repositório em `.agents/skills`. Depois, invoque a Skill com `$sussurros-scientific-editorial-workflow` ou permita a selecção automática quando a tarefa corresponder à descrição.
 
-A Skill pode ser consultada e adaptada noutros assistentes que aceitem instruções em Markdown. O carregamento automático depende das funcionalidades de cada ferramenta.
+### Claude Code
+
+Clone o projecto e copie `.claude/skills/sussurros-scientific-editorial-workflow/` para a pasta `.claude/skills/` do projecto em que pretende trabalhar. O Claude Code poderá então descobrir a Skill nesse contexto.
+
+### ChatGPT
+
+Na aplicação ChatGPT Desktop, utilize a área **Skills** para instalar ou importar a pasta da Skill, de acordo com as opções disponíveis na versão instalada. A pasta `.agents/skills/` contém o formato comum `SKILL.md` e os recursos de apoio.
+
+No ChatGPT Web e nas aplicações móveis, a utilização de Skills autónomas pode depender da distribuição através de um plugin. O repositório, por si só, não instala automaticamente a Skill nessas interfaces. Para uma distribuição mais ampla, será necessário preparar um pacote de plugin compatível.
+
+### Outras ferramentas
+
+O ficheiro principal `SKILL.md` pode ser adaptado a outros agentes que aceitem instruções Markdown ou o padrão Agent Skills. O carregamento automático, os caminhos e o suporte a ferramentas variam de produto para produto.
 
 ## Utilização
 
 Ao iniciar uma tarefa, forneça o tema ou manuscrito e, quando relevante, indique:
 
-- género do artigo;
+- género do conteúdo;
 - pergunta central e objectivo;
 - público-alvo;
 - idioma e variedade linguística;
 - âmbito temporal ou geográfico;
 - revista ou plataforma de destino;
 - norma de citação;
-- dados, documentos ou referências que devem ser considerados.
+- dados, documentos ou referências a considerar.
 
 Se faltar um elemento que altere materialmente o trabalho, a Skill deve pedir esclarecimento. Quando for possível avançar, deve declarar pressupostos e limitações.
-
-## Capas dos artigos
-
-O [guia de capas](.claude/skills/sussurros-scientific-editorial-workflow/references/capas-editoriais.md) reúne a direcção visual, exemplos e critérios de revisão das ilustrações principais do portal.
-
-A partir da raiz do repositório, gere um prompt em texto com Python 3.
-
-```sh
-python3 .claude/skills/sussurros-scientific-editorial-workflow/scripts/gerar_prompt_capa.py \
-  --titulo "O problema da causalidade na aprendizagem automática" \
-  --conceito "Intervir muda as condições em que o resultado é observado." \
-  --cena "Uma mão roda uma válvula de irrigação sobre campos cultivados." \
-  --limite "A cena é conceptual e não mostra um efeito medido na colheita."
-```
-
-Use o prompt na ferramenta de geração de imagens disponível. O guia indica como rever a capa e preparar o texto alternativo e o crédito.
 
 ## Modos de execução
 
@@ -87,20 +88,30 @@ Use o prompt na ferramenta de geração de imagens disponível. O guia indica co
 |---|---|
 | A — Divulgação científica | Explicação fundamentada para público amplo. |
 | B — Análise científica | Interpretação crítica e comparação de evidências. |
-| C — Revisão de literatura | Síntese narrativa, integrativa, de escopo ou sistemática, conforme o método efectivamente realizado. |
+| C — Revisão de literatura | Síntese narrativa, integrativa, de escopo ou sistemática, conforme o método realizado. |
 | D — Investigação original | Redacção baseada exclusivamente em dados e métodos reais. |
 | E — Revisão de manuscrito | Diagnóstico e correcção de um texto existente. |
 | F — Preparação para publicação | Adaptação às normas verificadas de uma revista ou plataforma. |
+| G — Artigo científico em Markdown | Artigo aprofundado com citações, referências, elementos visuais e SEO. |
+| H — Notícia e reportagem científica | Notícia, reportagem ou reportagem especial baseada em fontes verificáveis. |
 
 ## Integridade científica
 
-Não se devem inventar referências, autores, DOI, dados, resultados, métodos, aprovações éticas ou declarações. A Skill deve distinguir resultados, hipóteses e interpretações, assinalar incertezas, verificar fontes e evitar afirmações mais fortes do que a evidência permite.
+Não inventar referências, autores, DOI, dados, resultados, métodos, aprovações éticas, entrevistas ou declarações. Distinguir resultados, hipóteses e interpretações, assinalar incertezas e evitar afirmações mais fortes do que a evidência permite.
 
 A utilização da Skill não substitui a avaliação dos autores, a revisão por pares, a aprovação ética ou a decisão editorial. A responsabilidade pelo conteúdo submetido ou publicado permanece com os respectivos autores e responsáveis editoriais.
 
 ## Documentação
 
-Consulte o [fluxo editorial](docs/fluxo-editorial.md) e o [manual completo da Skill](SKILL.md).
+- [Fluxo editorial](docs/fluxo-editorial.md)
+- [Manual principal da Skill](SKILL.md)
+- [Funcionalidades avançadas](docs/funcionalidades-avancadas.md)
+- [Prompt para artigo científico em Markdown](docs/prompt-artigo-cientifico-markdown.md)
+- [Prompt para notícia e reportagem científica](docs/prompt-noticia-reportagem-cientifica.md)
+
+## Capas dos artigos
+
+O guia e o script de capas encontram-se nas pastas de recursos das versões Claude Code e Codex. Os comandos devem ser executados a partir da raiz do repositório, conforme o caminho da integração utilizada.
 
 ## Idioma e convenções
 
@@ -109,34 +120,3 @@ Por defeito, o material segue português de Moçambique e a ortografia anterior 
 ## Contribuições e licença
 
 Consulte [CONTRIBUTING.md](CONTRIBUTING.md) antes de propor alterações. O repositório é distribuído sob a licença MIT; veja [LICENSE](LICENSE).
-
-
-## Funcionalidades avançadas
-
-A Skill inclui módulos opcionais para:
-- encaminhamento da tarefa e planeamento proporcional;
-- auditoria de referências, DOI e correspondência entre citações e afirmações;
-- avaliação da força, consistência e aplicabilidade da evidência;
-- preparação de revisões sistemáticas e de escopo;
-- ética, autoria, conflitos de interesse e transparência na utilização de IA;
-- reprodutibilidade de dados e análises computacionais;
-- avaliação de revistas científicas e verificação de indexação;
-- revisão por pares e resposta aos revisores;
-- gestão de versões, correcções e actualizações pós-publicação;
-- controlo de consistência entre texto, tabelas e figuras.
-
-Os módulos são activados conforme a tarefa. A Skill não declara verificações, registos, aprovações ou procedimentos que não tenham sido efectivamente realizados.
-
-Consulte [Funcionalidades avançadas](docs/funcionalidades-avancadas.md) para os protocolos operacionais.
-
-
-## Modo de artigo científico em Markdown
-
-A Skill inclui um modo específico para produzir artigos científicos aprofundados em ficheiro `.md`, com citações no texto, referências verificadas, metadados SEO, gráficos adequados aos dados e imagens de licença livre com atribuição confirmada. Consulte o [prompt operacional](docs/prompt-artigo-cientifico-markdown.md).
-
-
-
-## Modo de notícia e reportagem científica
-
-A Skill também permite produzir notícias científicas recentes, notícias de investigação e reportagens sobre ciência, tecnologia, ambiente, saúde e histórias humanas ligadas à investigação. O modo inclui verificação de actualidade, confirmação de fontes primárias e independentes, atribuição jornalística, imagens com licença confirmada, metadados SEO e entrega em Markdown. Consulte o [prompt operacional](docs/prompt-noticia-reportagem-cientifica.md).
-
