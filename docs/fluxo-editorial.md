@@ -56,3 +56,8 @@ A sequência principal pode ser complementada por auditoria bibliográfica, aval
 ## Modo de artigo científico aprofundado em Markdown
 
 Para pedidos de artigos científicos completos, aplicar o modo específico documentado em [prompt-artigo-cientifico-markdown.md](prompt-artigo-cientifico-markdown.md). Inclui pesquisa aprofundada, citações e referências verificadas, selecção de gráficos baseada nos dados, imagens com licença e atribuição confirmadas, requisitos SEO e entrega em ficheiro Markdown.
+
+
+## Modo de notícia e reportagem científica
+
+Para notícias e reportagens, aplicar o modo específico descrito em [prompt-noticia-reportagem-cientifica.md](prompt-noticia-reportagem-cientifica.md). Confirmar datas e fontes primárias, distinguir informação jornalística de evidência científica, atribuir declarações, evitar cenas ou entrevistas inventadas e entregar em Markdown com metadados, fontes e imagens devidamente licenciadas.
