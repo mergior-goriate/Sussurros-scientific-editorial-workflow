@@ -59,9 +59,9 @@ Clone o projecto e copie `.claude/skills/sussurros-scientific-editorial-workflow
 
 ### ChatGPT
 
-Na aplicação ChatGPT Desktop, utilize a área **Skills** para instalar ou importar a pasta da Skill, de acordo com as opções disponíveis na versão instalada. A pasta `.agents/skills/` contém o formato comum `SKILL.md` e os recursos de apoio.
+Na aplicação ChatGPT Desktop, as Skills autónomas podem ser instaladas e seleccionadas na área **Skills**. Pode invocar a Skill com `@sussurros-scientific-editorial-workflow`.
 
-No ChatGPT Web e nas aplicações móveis, a utilização de Skills autónomas pode depender da distribuição através de um plugin. O repositório, por si só, não instala automaticamente a Skill nessas interfaces. Para uma distribuição mais ampla, será necessário preparar um pacote de plugin compatível.
+Para disponibilizar a Skill no ChatGPT Web, Desktop e dispositivos móveis como uma experiência distribuível, empacote-a num plugin e publique-o no directório de plugins compatível. Plugins podem reunir Skills e conectores. O repositório GitHub, por si só, não instala a Skill automaticamente em todas as interfaces.
 
 ### Outras ferramentas
 
