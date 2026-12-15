@@ -289,6 +289,10 @@ Não criar imagens que aparentem ser fotografias ou resultados reais quando são
 
 Tabelas e gráficos devem ter títulos, unidades, notas e fontes quando aplicável. Não duplicar no gráfico toda a informação já apresentada no texto sem necessidade.
 
+#### Imagem principal do artigo
+
+Ao criar uma capa ou preparar um prompt, consultar o [guia de capas editoriais](.claude/skills/sussurros-scientific-editorial-workflow/references/capas-editoriais.md). Partir da ideia central do artigo, escolher uma cena legível em miniatura e indicar o limite da metáfora visual. Usar a ferramenta de imagem disponível e entregar texto alternativo e crédito com o ficheiro.
+
 ### Fase 13 — SEO, metadados e apresentação digital
 
 Preparar os elementos editoriais e de descoberta:
