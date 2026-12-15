@@ -20,7 +20,7 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 .
 ├── .claude/
 │   └── skills/
-│       └── scientific-editorial/
+│       └── sussurros-scientific-editorial-workflow/
 │           └── SKILL.md
 ├── docs/
 │   └── fluxo-editorial.md
@@ -37,11 +37,11 @@ Este repositório reúne uma Skill reutilizável e documentação editorial. O f
 ## Instalação no Claude Code
 
 1. Clone ou descarregue este repositório.
-2. Copie ` .claude/skills/sussurros-scientific-editorial-workflow/` para a pasta `.claude/skills/` do projecto onde pretende utilizar a Skill.
+2. Copie `.claude/skills/sussurros-scientific-editorial-workflow/` para a pasta `.claude/skills/` do projecto onde pretende utilizar a Skill.
 3. Abra esse projecto no Claude Code.
 4. Peça uma tarefa editorial, por exemplo:
 
-   > Usa a Skill scientific-editorial para planear um artigo de divulgação científica sobre resistência bacteriana. Apresenta primeiro a pergunta editorial e a estratégia de pesquisa.
+   > Usa a Skill sussurros-scientific-editorial-workflow para planear um artigo de divulgação científica sobre resistência bacteriana. Apresenta primeiro a pergunta editorial e a estratégia de pesquisa.
 
 A Skill pode ser consultada e adaptada noutros assistentes que aceitem instruções em Markdown. O carregamento automático depende das funcionalidades de cada ferramenta.
 
