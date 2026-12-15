@@ -61,3 +61,8 @@ Para pedidos de artigos científicos completos, aplicar o modo específico docum
 ## Modo de notícia e reportagem científica
 
 Para notícias e reportagens, aplicar o modo específico descrito em [prompt-noticia-reportagem-cientifica.md](prompt-noticia-reportagem-cientifica.md). Confirmar datas e fontes primárias, distinguir informação jornalística de evidência científica, atribuir declarações, evitar cenas ou entrevistas inventadas e entregar em Markdown com metadados, fontes e imagens devidamente licenciadas.
+
+
+## Compatibilidade multiplataforma
+
+O fluxo editorial é independente de fornecedor. O conteúdo principal está em `SKILL.md`; as pastas `.agents/skills/` e `.claude/skills/` são integrações de carregamento. As instruções científicas e editoriais devem permanecer equivalentes entre as cópias. O Codex detecta Skills de repositório em `.agents/skills`; o Claude Code utiliza `.claude/skills`. No ChatGPT, a instalação de Skills autónomas depende da aplicação Desktop; a distribuição no ChatGPT Web e móvel pode exigir empacotamento como plugin.
