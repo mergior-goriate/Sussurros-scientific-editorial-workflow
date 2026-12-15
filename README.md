@@ -1,2 +1,90 @@
-# Sussurros-scientific-editorial-workflow
-Fluxo integrado de investigação, pesquisa bibliográfica, redacção e revisão científica para o Sussurros do Saber. Uma Skill para apoiar a produção de artigos científicos e de divulgação científica, com rigor metodológico, referências verificáveis, revisão editorial e optimização para publicação.
+# Sussurros do Saber — Scientific Editorial Workflow
+
+Fluxo integrado de investigação, pesquisa bibliográfica, redacção e revisão científica para a produção de conteúdos do **Sussurros do Saber**.
+
+Este repositório reúne uma Skill reutilizável e documentação editorial. O fluxo acompanha o trabalho desde a definição do tema até à verificação final e preparação para publicação. Abrange divulgação científica, análise, revisão de literatura, investigação original, revisão de manuscritos e preparação para publicação.
+
+## Objectivos
+
+- Planear a investigação antes da redacção.
+- Localizar, avaliar e verificar fontes científicas e documentais.
+- Confirmar a correspondência entre afirmações e referências.
+- Organizar evidências, resultados divergentes e limitações.
+- Redigir e rever textos com rigor científico e linguagem clara.
+- Verificar citações, DOI, imagens, licenças, metadados e ligações.
+- Preparar conteúdos para publicação no portal Sussurros do Saber.
+
+## Estrutura
+
+```text
+.
+├── .claude/
+│   └── skills/
+│       └── scientific-editorial/
+│           └── SKILL.md
+├── docs/
+│   └── fluxo-editorial.md
+├── SKILL.md
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md
+```
+
+- **`.claude/skills/scientific-editorial/SKILL.md`** — instalação ao nível do projecto para Claude Code.
+- **`SKILL.md`** — cópia autónoma da Skill para consulta e integração noutros ambientes compatíveis.
+- **`docs/fluxo-editorial.md`** — visão operacional do processo editorial e critérios de qualidade.
+
+## Instalação no Claude Code
+
+1. Clone ou descarregue este repositório.
+2. Copie `.claude/skills/scientific-editorial/` para a pasta `.claude/skills/` do projecto onde pretende utilizar a Skill.
+3. Abra esse projecto no Claude Code.
+4. Peça uma tarefa editorial, por exemplo:
+
+   > Usa a Skill scientific-editorial para planear um artigo de divulgação científica sobre resistência bacteriana. Apresenta primeiro a pergunta editorial e a estratégia de pesquisa.
+
+A Skill pode ser consultada e adaptada noutros assistentes que aceitem instruções em Markdown. O carregamento automático depende das funcionalidades de cada ferramenta.
+
+## Utilização
+
+Ao iniciar uma tarefa, forneça o tema ou manuscrito e, quando relevante, indique:
+
+- género do artigo;
+- pergunta central e objectivo;
+- público-alvo;
+- idioma e variedade linguística;
+- âmbito temporal ou geográfico;
+- revista ou plataforma de destino;
+- norma de citação;
+- dados, documentos ou referências que devem ser considerados.
+
+Se faltar um elemento que altere materialmente o trabalho, a Skill deve pedir esclarecimento. Quando for possível avançar, deve declarar pressupostos e limitações.
+
+## Modos de execução
+
+| Modo | Aplicação |
+|---|---|
+| A — Divulgação científica | Explicação fundamentada para público amplo. |
+| B — Análise científica | Interpretação crítica e comparação de evidências. |
+| C — Revisão de literatura | Síntese narrativa, integrativa, de escopo ou sistemática, conforme o método efectivamente realizado. |
+| D — Investigação original | Redacção baseada exclusivamente em dados e métodos reais. |
+| E — Revisão de manuscrito | Diagnóstico e correcção de um texto existente. |
+| F — Preparação para publicação | Adaptação às normas verificadas de uma revista ou plataforma. |
+
+## Integridade científica
+
+Não se devem inventar referências, autores, DOI, dados, resultados, métodos, aprovações éticas ou declarações. A Skill deve distinguir resultados, hipóteses e interpretações, assinalar incertezas, verificar fontes e evitar afirmações mais fortes do que a evidência permite.
+
+A utilização da Skill não substitui a avaliação dos autores, a revisão por pares, a aprovação ética ou a decisão editorial. A responsabilidade pelo conteúdo submetido ou publicado permanece com os respectivos autores e responsáveis editoriais.
+
+## Documentação
+
+Consulte o [fluxo editorial](docs/fluxo-editorial.md) e o [manual completo da Skill](SKILL.md).
+
+## Idioma e convenções
+
+Por defeito, o material segue português de Moçambique e a ortografia anterior ao Acordo Ortográfico de 1990, conforme a orientação editorial do Sussurros do Saber. A norma pode ser alterada quando o público, a revista ou o utilizador o exigir.
+
+## Contribuições e licença
+
+Consulte [CONTRIBUTING.md](CONTRIBUTING.md) antes de propor alterações. O repositório é distribuído sob a licença MIT; veja [LICENSE](LICENSE).
