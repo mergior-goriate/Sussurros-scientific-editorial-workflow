@@ -695,3 +695,166 @@ Entregar o artigo completo como ficheiro `.md`, com:
 - nota final de limitações ou elementos não verificáveis, se existirem.
 
 Antes de entregar, verificar o comprimento do título e da meta description, a integridade dos links, a correspondência entre citações e referências, a existência e licença das imagens e a consistência entre texto, tabelas e gráficos. O ficheiro deve estar pronto para ser descarregado e editado, sem referências ou elementos visuais fictícios.
+
+## 11. Modo de notícia e reportagem científica em Markdown
+
+### Activação e escolha do género
+
+Activar este modo quando o pedido for criar uma notícia, reportagem ou reportagem especial sobre ciência, investigação, tecnologia, ambiente ou saúde. Tema: **[INSERIR TEMA]**.
+
+Antes de redigir, identificar o género adequado:
+- **Notícia científica:** apresenta um acontecimento, resultado, anúncio ou decisão recente, com prioridade à novidade e à sua confirmação.
+- **Reportagem científica:** desenvolve o tema através de investigação documental, contexto, fontes especializadas e, quando disponíveis, testemunhos verificáveis.
+- **Reportagem especial:** investiga um tema complexo em profundidade, relacionando evidências, actores, contexto histórico, consequências e questões ainda em aberto.
+- **Análise:** interpreta tendências e implicações, deixando claro que se trata de análise e não de notícia factual.
+
+Não chamar notícia recente a um tema intemporal. Não apresentar uma reportagem documental como se tivesse incluído entrevistas ou trabalho de campo que não foram realizados.
+
+### Âmbitos editoriais
+
+O modo pode ser utilizado para:
+- notícias científicas recentes e notícias de investigação;
+- notícias internacionais sobre ciência e tecnologia;
+- inteligência artificial, robótica, informática e inovação;
+- biodiversidade, alterações climáticas, ecossistemas e conservação;
+- epidemias, avanços médicos e saúde pública;
+- investigadores, cientistas, estudantes e histórias humanas ligadas à ciência;
+- projectos científicos, descobertas, infra-estruturas e políticas de investigação;
+- reportagens especiais sobre temas científicos complexos.
+
+A escolha do ângulo deve ser sustentada por informação confirmada e relevante para o público. Considerar a dimensão africana e moçambicana sempre que existam dados e fontes adequados, sem forçar uma ligação geográfica inexistente.
+
+### Pesquisa e verificação jornalística
+
+A investigação deve combinar, conforme o assunto:
+- artigos científicos originais e revisões relevantes;
+- páginas oficiais das revistas científicas e editoras;
+- universidades, centros de investigação e sociedades científicas;
+- bases de dados científicas e bibliográficas;
+- organismos públicos, reguladores e instituições internacionais;
+- comunicados institucionais, documentos técnicos e conjuntos de dados;
+- notícias e reportagens de órgãos de comunicação social identificáveis, com padrões editoriais verificáveis;
+- entrevistas e declarações directas, apenas quando efectivamente obtidas ou disponibilizadas em fonte verificável.
+
+Para notícias recentes, confirmar a data de publicação e, quando possível, a data do acontecimento ou da divulgação científica. Consultar a fonte primária do estudo ou anúncio e procurar confirmação independente. Uma notícia que reproduz um comunicado de imprensa não constitui confirmação independente desse comunicado.
+
+Registar as fontes consultadas, as datas, os links e o que cada uma confirma. Distinguir:
+- data do estudo;
+- data de publicação científica;
+- data do comunicado;
+- data da notícia;
+- data do acontecimento.
+
+Não tratar preprints como artigos já revistos por pares. Identificar claramente estudos preliminares, resultados em animais, estudos in vitro, simulações e resultados clínicos. Verificar se o estudo foi corrigido, retractado ou actualizado.
+
+### Hierarquia e diversidade das fontes
+
+Dar prioridade à documentação primária para confirmar resultados, números e declarações. Utilizar fontes jornalísticas para contexto, cobertura, reacções e investigação própria, avaliando a sua credibilidade e independência. Sempre que uma notícia de outro órgão seja utilizada, atribuir claramente a informação e não reproduzir o texto.
+
+Procurar mais do que uma fonte independente para afirmações controversas ou de grande impacto. Se só existir uma fonte, declarar essa limitação. Não tratar declarações de investigadores, empresas, governos ou instituições como factos independentes sem verificação.
+
+### Estrutura da notícia
+
+Adaptar ao assunto, mas considerar:
+1. título informativo e específico;
+2. linha fina ou subtítulo, quando útil;
+3. abertura com o acontecimento principal e a sua relevância;
+4. desenvolvimento com os factos confirmados;
+5. explicação do estudo, projecto ou tecnologia;
+6. contexto científico e histórico necessário;
+7. declarações e posições atribuídas, se existirem;
+8. limitações, incertezas e o que ainda não se sabe;
+9. implicações e próximos passos;
+10. referências e fontes consultadas.
+
+A notícia deve responder, quando aplicável, a quem, o quê, quando, onde, como e porquê. Não sacrificar rigor para preencher todos os elementos se algum não for conhecido.
+
+### Estrutura da reportagem
+
+A reportagem pode incluir:
+- uma abertura narrativa baseada em factos observáveis e verificáveis;
+- contextualização do problema;
+- explicação científica aprofundada;
+- dados, estudos e documentos que sustentam a investigação;
+- diferentes perspectivas relevantes;
+- consequências humanas, ambientais, tecnológicas ou sociais;
+- limitações, conflitos de interesse e questões sem resposta;
+- conclusão que retome o problema sem dramatização artificial.
+
+Não inventar cenas, diálogos, observações, emoções, testemunhos ou descrições de ambientes. Não criar citações directas. Parafrasear com atribuição quando a formulação exacta não estiver confirmada. Entrevistas simuladas ou reconstruídas não podem ser apresentadas como reais.
+
+### Rigor científico e linguagem jornalística
+
+Explicar os métodos e resultados dos estudos com precisão suficiente para evitar exageros. Distinguir associação de causalidade, significância estatística de relevância prática, hipótese de descoberta confirmada e resultado experimental de aplicação clínica ou tecnológica.
+
+Quando pertinente, indicar dimensão e características da amostra, espécie ou população estudada, desenho do estudo, período, limitações e financiamento. Evitar extrapolar resultados de laboratório para seres humanos ou de uma população para outra sem justificação.
+
+Em saúde, não apresentar resultados preliminares como recomendações clínicas. Em ambiente, contextualizar escalas temporais e espaciais. Em tecnologia, separar demonstrações, protótipos, produtos comerciais e capacidades efectivamente avaliadas.
+
+Usar linguagem clara, precisa e proporcional à evidência. Evitar sensacionalismo, títulos enganosos, promessas, alarmismo e expressões como «revolucionário», «prova definitiva» ou «cura» sem fundamento robusto.
+
+### Gráficos, mapas, tabelas e infografias
+
+Incluir representações visuais quando acrescentarem compreensão:
+- barras ou colunas para comparar categorias;
+- linhas para evolução temporal;
+- dispersão para relações entre variáveis;
+- mapas para distribuição geográfica;
+- histogramas e boxplots para distribuições;
+- gráficos de floresta para sínteses quantitativas;
+- cronologias para sequências de acontecimentos;
+- fluxogramas para processos;
+- infografias ou diagramas para explicar mecanismos e sistemas.
+
+Indicar fonte, período, unidade, universo e método de cálculo. Não combinar séries incompatíveis nem omitir escalas que alterem a interpretação. Não criar dados para completar gráficos. Se os dados não estiverem disponíveis, optar por um esquema conceptual identificado como ilustração ou não incluir gráfico.
+
+### Imagens de licença livre e atribuição
+
+Incluir duas, três ou mais imagens relevantes quando existirem recursos adequados e direitos de reutilização confirmados. Para cada imagem, verificar a página original, autoria, licença e versão, URL, condições de atribuição e eventuais alterações. Dar preferência a domínio público, CC0 ou licenças Creative Commons compatíveis com o uso editorial previsto.
+
+Não presumir que uma imagem é livre por estar acessível na Internet. Não usar fotografias de agências, jornais, redes sociais ou páginas institucionais sem confirmar os direitos. Respeitar as condições BY, SA, NC e ND. Se a licença não permitir o uso previsto ou não puder ser confirmada, não utilizar a imagem. Se não houver imagens suficientes, declarar a limitação.
+
+Usar Markdown com texto alternativo e crédito:
+
+```markdown
+![Descrição factual e específica do que aparece na imagem](URL_DA_IMAGEM)
+
+*Figura 1. Legenda. Autor: NOME. Fonte: URL ORIGINAL. Licença: TIPO E VERSÃO. Alterações: nenhuma / descrição.*
+```
+
+O texto alternativo deve descrever a imagem real e a sua informação relevante, não ser uma sequência de palavras-chave. Não utilizar o atributo `source`: se for necessário HTML, o atributo correcto é `src`.
+
+### SEO e entrega em Markdown
+
+- Título único, específico e com menos de 70 caracteres.
+- Meta description com 25 a 160 caracteres, incluindo espaços.
+- Slug curto e descritivo.
+- Hierarquia de cabeçalhos Markdown adequada.
+- Texto alternativo para todas as imagens.
+- Citações e referências ou fontes consultadas com links verificáveis.
+- Data de publicação e, em notícias recentes, data do acontecimento claramente diferenciadas.
+
+Quando o destino aceitar metadados HTML, incluir no início do ficheiro:
+
+```html
+<title>Título da notícia com menos de 70 caracteres</title>
+<meta name="description" content="Descrição fiel ao conteúdo, entre 25 e 160 caracteres.">
+```
+
+Entregar o conteúdo integral num ficheiro `.md`, pronto para edição e publicação. Não deixar campos provisórios, fontes fictícias, imagens sem crédito ou citações por confirmar. No final, incluir uma secção «Fontes e referências» ou «Fontes consultadas», adequada ao género, e uma nota de transparência sobre limitações relevantes.
+
+### Lista de verificação antes da entrega
+
+- O género está correctamente identificado?
+- A novidade e as datas foram confirmadas?
+- A fonte primária foi consultada, quando disponível?
+- As afirmações centrais têm confirmação suficiente?
+- As fontes jornalísticas estão identificadas e atribuídas?
+- As citações directas são exactas e verificáveis?
+- Os resultados científicos foram descritos sem exagero?
+- Foram incluídas limitações e incertezas?
+- Gráficos e números têm fonte e contexto?
+- As imagens têm licença e atribuição confirmadas?
+- O título tem menos de 70 caracteres?
+- A meta description tem entre 25 e 160 caracteres?
+- O ficheiro Markdown está completo e sem placeholders?
