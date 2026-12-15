@@ -51,3 +51,8 @@ A expressão «pronto para publicação» só deve ser utilizada depois de verif
 ## Módulos complementares
 
 A sequência principal pode ser complementada por auditoria bibliográfica, avaliação da evidência, revisão sistemática ou de escopo, verificação ética, transparência sobre IA, reprodutibilidade, avaliação de revistas, revisão por pares e acompanhamento pós-publicação. A aplicação deve ser proporcional ao género e ao risco da tarefa. Consulte [funcionalidades avançadas](funcionalidades-avancadas.md) para os procedimentos.
+
+
+## Modo de artigo científico aprofundado em Markdown
+
+Para pedidos de artigos científicos completos, aplicar o modo específico documentado em [prompt-artigo-cientifico-markdown.md](prompt-artigo-cientifico-markdown.md). Inclui pesquisa aprofundada, citações e referências verificadas, selecção de gráficos baseada nos dados, imagens com licença e atribuição confirmadas, requisitos SEO e entrega em ficheiro Markdown.
