@@ -577,3 +577,121 @@ O utilizador pode activar uma função pelo nome, sem precisar de memorizar uma 
 - **Actualizar artigo:** reavaliar evidência e preparar nota de actualização.
 
 Os comandos são atalhos para os procedimentos descritos; não substituem as verificações nem autorizam a inventar informação.
+
+
+## 10. Modo de produção de artigo científico aprofundado em Markdown
+
+### Activação
+
+Activar este modo quando o pedido incluir a criação de um artigo científico aprofundado, referenciado e citado, com entrega em ficheiro `.md`. O tema deve ser indicado pelo utilizador. Se o tema estiver em branco, solicitar apenas o tema antes de iniciar a investigação.
+
+### Instrução editorial de execução
+
+Produzir um artigo científico aprofundado sobre **[INSERIR TEMA]**, com rigor científico, metodológico e editorial. Tratar o tema de forma analítica e detalhada, sustentando as afirmações em investigação científica verificável.
+
+A base documental deve privilegiar, conforme a área:
+- artigos científicos originais;
+- revisões sistemáticas, meta-análises e revisões de literatura relevantes;
+- revistas científicas com processos editoriais identificáveis;
+- livros académicos e capítulos especializados;
+- bases de dados bibliográficas e científicas;
+- relatórios técnicos e documentos de universidades, centros de investigação, sociedades científicas e organismos oficiais.
+
+A selecção das fontes deve ser crítica. Dar prioridade a estudos primários para resultados específicos e usar revisões para contextualização e síntese. Considerar a actualidade, a qualidade metodológica, a pertinência geográfica e a existência de resultados divergentes. Não usar a quantidade de referências como substituto da qualidade da evidência.
+
+Citar as fontes no corpo do texto, junto das afirmações que sustentam, e apresentar a lista completa de referências no final. Usar APA 7 por defeito, salvo norma diferente solicitada. Confirmar metadados e DOI/URL. Nunca inventar referências, citações, autores, dados, resultados ou identificadores. Se uma fonte não puder ser consultada integralmente, declarar essa limitação e não atribuir-lhe conclusões que não possam ser confirmadas.
+
+O artigo deve explicar conceitos, mecanismos, contexto histórico ou científico quando relevante, estado actual do conhecimento, métodos usados nos estudos-chave, resultados, controvérsias, limitações, lacunas e perspectivas de investigação. Distinguir claramente factos estabelecidos, evidência emergente, hipóteses e interpretações. Não apresentar uma revisão narrativa como revisão sistemática nem investigação secundária como investigação original.
+
+### Estrutura recomendada
+
+Adaptar a estrutura ao tema e ao género, incluindo quando adequado:
+1. Título específico e original.
+2. Meta description.
+3. Resumo.
+4. Palavras-chave.
+5. Introdução e contextualização do problema.
+6. Objectivos e pergunta orientadora.
+7. Enquadramento conceptual e teórico.
+8. Desenvolvimento temático por secções coerentes.
+9. Síntese crítica dos estudos e da evidência.
+10. Controvérsias, limitações e lacunas de conhecimento.
+11. Implicações científicas, práticas ou sociais.
+12. Perspectivas de investigação futura.
+13. Conclusão.
+14. Referências bibliográficas.
+
+Não incluir secções que não se adequem ao género. Em investigação original, só apresentar métodos, resultados e declarações que correspondam a trabalho realmente realizado.
+
+### Gráficos, tabelas e representações
+
+Avaliar se os dados e a explicação beneficiam de representação visual. Escolher o tipo de gráfico segundo a natureza da variável e a pergunta:
+- gráfico de barras ou colunas para comparar categorias;
+- gráfico de linhas para evolução temporal ou séries ordenadas;
+- diagrama de dispersão para associação entre variáveis quantitativas;
+- histograma ou densidade para distribuição;
+- boxplot ou violin plot para comparar distribuições;
+- gráfico de floresta para estimativas e intervalos de confiança de estudos;
+- mapa para padrões espaciais, apenas com dados geográficos adequados;
+- fluxograma para processos de selecção ou procedimentos;
+- diagramas conceptuais para mecanismos e relações teóricas.
+
+Cada representação deve ter número, título, legenda, unidades, fonte e nota metodológica quando necessário. Explicar no texto o que a figura permite observar e quais são os seus limites. Não criar valores, séries, amostras ou resultados para preencher um gráfico. Se não existirem dados verificáveis, usar um esquema conceptual claramente identificado ou omitir o gráfico. Disponibilizar, quando possível, os dados subjacentes e o método de construção.
+
+### Imagens de licença livre
+
+Incluir, sempre que existam imagens relevantes e adequadas, pelo menos duas ou três imagens provenientes da Internet com licença que permita a reutilização pretendida. Para cada imagem:
+- localizar a página original do recurso, não apenas uma página de resultados;
+- confirmar a licença aplicável à imagem específica e a versão da licença;
+- verificar autor/criador, título ou descrição, plataforma, URL de origem e condições de atribuição;
+- registar alterações ou adaptações realizadas;
+- confirmar se a licença permite publicação, adaptação e uso comercial, quando aplicável;
+- não presumir que uma imagem é livre por estar acessível, ser apresentada num motor de pesquisa ou ter sido publicada numa rede social.
+
+Dar preferência a domínio público, CC0 ou licenças Creative Commons compatíveis com o uso editorial previsto. Respeitar condições como BY, SA, NC e ND; não usar material NC quando o contexto envolver uso comercial, nem material ND se for necessário adaptar. Se a licença, autoria ou origem não puder ser confirmada, não usar a imagem. Se não forem encontradas duas ou três imagens adequadas com direitos verificáveis, declarar a limitação em vez de inventar créditos ou utilizar imagens sem autorização.
+
+No Markdown, inserir imagens com texto alternativo descritivo e legenda/crédito próximo. Exemplo de sintaxe:
+
+```markdown
+![Descrição específica do conteúdo visual e da sua relevância para o artigo](URL_DA_IMAGEM)
+
+*Figura 1. Legenda informativa. Autor: NOME. Fonte: PLATAFORMA — URL ORIGINAL. Licença: TIPO E VERSÃO. Alterações: nenhuma / descrição das alterações.*
+```
+
+Não deixar placeholders ou URLs fictícios na versão final. Garantir que o texto alternativo descreve a imagem concreta, não apenas repete palavras-chave.
+
+### Requisitos SEO e metadados
+
+- Título com menos de 70 caracteres, único, específico e fiel ao conteúdo.
+- Meta description entre 25 e 160 caracteres, contando espaços.
+- Slug curto, legível e descritivo.
+- Hierarquia correcta de títulos Markdown (`#`, `##`, `###`).
+- Palavras-chave naturais, sem repetição artificial.
+- Texto alternativo descritivo para todas as imagens.
+- Metadados HTML no início do ficheiro quando o destino exigir ou aceitar esse formato.
+
+Exemplo de bloco de metadados, a adaptar e validar:
+
+```html
+<title>Título específico com menos de 70 caracteres</title>
+<meta name="description" content="Descrição clara do conteúdo, entre 25 e 160 caracteres.">
+```
+
+A etiqueta HTML de imagem pode ser usada quando a plataforma exigir esse formato, mas em Markdown normal deve preferir-se a sintaxe `![alt](URL)`. Se for usado HTML, o atributo deve ser `src`, não `source`:
+
+```html
+<img src="URL_DA_IMAGEM" alt="Descrição precisa e contextual da imagem">
+```
+
+### Entrega obrigatória
+
+Entregar o artigo completo como ficheiro `.md`, com:
+- conteúdo integral em Markdown;
+- citações no corpo do texto;
+- referências bibliográficas verificadas;
+- imagens incorporadas por URL com legenda, autoria, origem e licença;
+- gráficos e tabelas relevantes, com fontes e explicação;
+- título, meta description e slug;
+- nota final de limitações ou elementos não verificáveis, se existirem.
+
+Antes de entregar, verificar o comprimento do título e da meta description, a integridade dos links, a correspondência entre citações e referências, a existência e licença das imagens e a consistência entre texto, tabelas e gráficos. O ficheiro deve estar pronto para ser descarregado e editado, sem referências ou elementos visuais fictícios.
